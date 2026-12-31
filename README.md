@@ -44,4 +44,4 @@ The original conversation runner and the stricter trace tests share 118 cases. T
 
 ## AI use
 
-OpenAI ChatGPT/Codex assisted with selecting the level, designing the approach, writing the implementation, creating fixtures and regression tests, running the comparison, debugging the parser and drafting documentation and demo guidance. The submitted agent itself runs offline using Python rules.
+OpenAI ChatGPT/Codex assisted with designing the approach, writing the implementation, creating fixtures and regression tests, running the comparison, debugging the parser and drafting documentation and demo guidance. The submitted agent itself runs offline using Python rules.
